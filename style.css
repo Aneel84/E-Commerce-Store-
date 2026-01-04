@@ -1,0 +1,428 @@
+*{
+padding: 0%;
+margin: 0%;
+color: black
+}
+.geo{
+height: 60px;
+background-color: aquamarine;
+}
+#ri{
+    margin-left: 25px;
+    margin-top: 25px;
+margin-right: 100px;
+}
+#lo{
+    float: right;
+text-align: center;
+text-decoration: none;
+    background-color: aquamarine;
+    margin-right:  25px;
+    margin-top: 15px;
+    padding:  10px;
+}
+#g{
+float: right;
+margin-top: 15px;
+margin-right: 25px;
+}
+a{
+    text-decoration: none;
+    margin: 50px;
+  }
+.all{
+    background-color: aquamarine;
+}
+.pa{
+display: inline;
+font-size: 100px;
+margin: 0%;
+padding: 0%;
+}
+#h{
+
+margin-left: 200px;
+}
+#di{  
+    margin: 25px;
+    color:rgb(25, 95, 48);
+}
+p{
+    display: inline-block;
+}
+#pu{
+margin-right: 10px;
+float: right;
+}
+#t{
+    margin: 25px;
+color: darkcyan;
+
+font-size: 30px;
+}
+#ex{
+    text-align: center;
+    float: left;
+    display: inline;
+  padding: 25px;
+  margin: 50px;
+color: white;
+background-color: rgb(2, 34, 2);
+}
+h1{
+text-align: center;
+}
+#be{
+font-size:50px;
+color: rgb(25, 95, 48);
+margin: 30px;
+margin-top: 150px;
+}
+#ge{
+font-size: 20px;
+    margin: 50px;
+text-align: center;
+}
+#pi{
+    height: 700px;
+    margin: 10px;
+    margin-left: 20px;
+background-color: grey;
+}
+#pii{
+    height: 700px;
+    margin: 10px;
+background-color: lightblue;
+}
+#piii{
+    height: 700px;
+    margin: 10px;
+background-color: hsla(164, 83%, 73%, 0.479);
+}
+#tiii{
+    display: inline;
+float: right;
+margin-right: 215px;
+font-weight: bold;
+text-align: center;
+}
+#tii{
+font-weight: bold;
+margin-left: 430px;
+display: inline-block;
+text-align: center;
+}
+.pi{
+    display: inline;
+    }
+#ti{
+    text-align: center;
+    font-weight: bold;
+    float: left;
+display: inline;
+margin-left: 174px;
+}
+#se{
+
+text-align: center;
+
+}
+.bu{
+  margin: 100px;
+    padding: 25px;
+padding-left: 50px;
+padding-right: 50px;
+border-color: black;
+border-radius: 10px;
+background-color: white;
+}
+#our{
+color:rgb(25, 95, 48);
+font-size: 60px;
+margin: 25px;
+margin-bottom: 80px;
+}
+#sal{
+text-align: center;
+}
+#ul{
+    text-decoration: underline;
+}
+
+#in{
+
+margin-left: 100px;
+margin-right: 100px;
+
+}
+#s {
+    
+    padding-top: 25px;
+    position: relative;
+    margin: 25px;
+margin-left: 40px;
+    height: 350px;
+    vertical-align: top; 
+}
+
+#si {
+    position: relative;
+    margin: 50px;
+    height: 350px;
+    background-color: rgb(211, 211, 211);
+    vertical-align: top; 
+    margin-bottom: 25px;
+}
+
+#sii {
+    padding-top: 25px;
+    position: relative;
+    margin: 25px;
+    height: 350px;
+    vertical-align: top; 
+}
+
+#siii {
+    padding-top: 25px;
+    position: relative;
+    margin: 25px;
+    height: 350px;
+    vertical-align: top; 
+    margin-left: 50px;
+}
+
+
+#p1{
+
+float: right;
+margin-right: 115px;
+}
+
+#p2{
+   
+    float: right;
+    margin-right: 230px;
+}
+#p3{
+display: inline-block;
+margin-left: 460px;
+
+}
+#p4{
+    margin-left: -510px;
+    display: inline-block;
+}
+
+
+#a {
+    
+    padding-top: 25px;
+    position: relative;
+    margin: 25px;
+margin-left: 130px;
+    height: 350px;
+    vertical-align: top; 
+}
+
+#aa {
+    position: relative;
+    margin: 50px;
+    height: 350px;
+    background-color: rgb(211, 211, 211);
+    vertical-align: top; 
+    margin-bottom: 25px;
+}
+
+#aaa {
+    padding-top: 25px;
+    position: relative;
+    margin: 25px;
+    height: 350px;
+    vertical-align: top; 
+}
+
+#aaaa {
+    
+    position: relative;
+    margin: 50px;
+    height: 350px;
+    vertical-align: top; 
+    margin-left: 50px;
+    background-color: linen;
+    margin-bottom: 25px;
+}
+
+
+
+#a1{
+
+    float: right;
+    margin-right: 200px;
+    }
+    
+    #a2{
+       
+        float: right;
+        margin-right: 230px;
+    }
+    #a3{
+    display: inline-block;
+    margin-left: 570px;
+    
+    }
+    #a4{
+        margin-left: -520px;
+        display: inline-block;
+    }
+  
+
+#exc{
+    display: inline-block;
+    margin-top: 100px;
+margin-left: 200px;
+margin-right: 200px;
+background-color: aquamarine;
+
+
+}
+#off{
+    float: right;
+    margin: 50px;
+    margin-right: 300px;
+display: inline;
+color: rgb(25, 95, 48);
+font-size: 50px;
+}
+
+
+#exp{
+
+    margin-left: 100px;
+}
+#un{
+    margin: -250px;
+margin-right: 265px;
+    float: right;
+}
+
+#da{
+    
+    margin-right: 520px;
+    margin-top: -175px;
+ padding: 25px;
+ background-color: rgb(255, 255, 255);
+ text-align: center;   
+ float: right;
+}
+
+#ho{
+    margin-right: 425px;
+    margin-top: -175px;
+ padding: 25px;
+ background-color: rgb(255, 255, 255);
+text-align: center;
+float: right;
+}
+#mo{
+
+    margin-right: 335px;
+    margin-top: -175px;
+ padding: 25px;
+ background-color: rgb(255, 255, 255);
+text-align: center;
+float: right;
+
+
+
+
+}
+#buy{
+    margin-bottom: 25px;
+    margin-top: -67px;
+    margin-right: 435px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-right: 50px;
+    padding-left: 50px;
+    float: right;
+    color: white;
+    background-color: rgba(25, 95, 48);
+}
+
+#des{
+    font-size: 50px;
+color: rgb(25, 95, 48);
+margin-top: 100px;
+}
+#imm{
+    float: right;
+    margin-right:250px ;
+    margin-top: 50px;
+     display: inline;
+color: rgb(25, 95, 48);
+font-size: 30px;
+
+
+}
+
+#i{
+    height: 700px;
+    margin: 10px;
+    margin-left: 20px;
+background-color: grey;
+}
+#ii{
+    height: 700px;
+    margin: 10px;
+background-color: lightblue;
+}
+#iii{
+    height: 700px;
+    margin: 10px;
+background-color: hsla(164, 83%, 73%, 0.479);
+}
+
+#tt{
+font-weight: bold;
+margin-left: 300px;
+display: inline-block;
+text-align: center;
+}
+.iv{
+    display: inline;
+    }
+#tv{
+    text-align: center;
+    font-weight: bold;
+    float: left;
+display: inline;
+margin-left: 174px;
+}
+#outwear{
+
+font-size: 40px;
+margin-bottom: 15px;
+}
+#dresses{
+
+    font-size: 40px;
+margin-bottom: 15px;
+}
+#accessories{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+#ttt{
+    display: inline;
+float: right;
+margin-right: 180px;
+font-weight: bold;
+text-align: center;
+}
+#d{
+color:rgb(25, 95, 48); ;
+margin-top: 50px;
+
+}
+
